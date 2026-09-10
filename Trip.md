@@ -5,4 +5,4 @@ If you are completely serious about expanding your mind, let's start with someth
 
 ## Table of Contents
 
-00 - [spin-triplet superconductivity](/0/20/26/09/10/spin-triplet superconductivity.md)
+00 - [spin-triplet superconductivity](/~/trip/spin-triplet%20superconductivity.md)
